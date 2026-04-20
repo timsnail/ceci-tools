@@ -1,0 +1,129 @@
+<svg width="1024" height="1024" viewBox="0 0 680 520" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="nlg" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#4DFFD6"/>
+<stop offset="33%" stop-color="#7CFF8A"/>
+<stop offset="66%" stop-color="#FFD84D"/>
+<stop offset="100%" stop-color="#FF5C9E"/>
+</linearGradient>
+<linearGradient id="nlg2" x1="0%" y1="100%" x2="100%" y2="0%">
+<stop offset="0%" stop-color="#4DFFD6"/>
+<stop offset="50%" stop-color="#7CFF8A"/>
+<stop offset="100%" stop-color="#FFD84D"/>
+</linearGradient>
+<radialGradient id="core" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#E8FFF4"/>
+<stop offset="40%" stop-color="#4DFFD6"/>
+<stop offset="100%" stop-color="#0A5547"/>
+</radialGradient>
+<linearGradient id="innerhex" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#0F1A1F" stop-opacity="0.85"/>
+<stop offset="100%" stop-color="#050A0C" stop-opacity="0.85"/>
+</linearGradient>
+</defs>
+
+<g transform="translate(340 260)">
+
+<g opacity="0.85">
+<g transform="rotate(0)"><rect x="-6" y="-195" width="12" height="22" rx="1.5" fill="#4DFFD6"/></g>
+<g transform="rotate(30)"><rect x="-6" y="-195" width="12" height="22" rx="1.5" fill="#7CFF8A"/></g>
+<g transform="rotate(60)"><rect x="-6" y="-195" width="12" height="22" rx="1.5" fill="#FFD84D"/></g>
+<g transform="rotate(90)"><rect x="-6" y="-195" width="12" height="22" rx="1.5" fill="#FF8A5C"/></g>
+<g transform="rotate(120)"><rect x="-6" y="-195" width="12" height="22" rx="1.5" fill="#FF5C9E"/></g>
+<g transform="rotate(150)"><rect x="-6" y="-195" width="12" height="22" rx="1.5" fill="#C55CFF"/></g>
+<g transform="rotate(180)"><rect x="-6" y="-195" width="12" height="22" rx="1.5" fill="#5C9EFF"/></g>
+<g transform="rotate(210)"><rect x="-6" y="-195" width="12" height="22" rx="1.5" fill="#4DFFD6"/></g>
+<g transform="rotate(240)"><rect x="-6" y="-195" width="12" height="22" rx="1.5" fill="#7CFF8A"/></g>
+<g transform="rotate(270)"><rect x="-6" y="-195" width="12" height="22" rx="1.5" fill="#FFD84D"/></g>
+<g transform="rotate(300)"><rect x="-6" y="-195" width="12" height="22" rx="1.5" fill="#FF5C9E"/></g>
+<g transform="rotate(330)"><rect x="-6" y="-195" width="12" height="22" rx="1.5" fill="#C55CFF"/></g>
+</g>
+
+<circle cx="0" cy="0" r="178" fill="none" stroke="url(#nlg)" stroke-width="2.5"/>
+<circle cx="0" cy="0" r="168" fill="none" stroke="url(#nlg)" stroke-width="0.8" opacity="0.6"/>
+
+<g stroke="#4DFFD6" stroke-width="1" opacity="0.7">
+<line x1="0" y1="-160" x2="0" y2="-150"/>
+<line x1="0" y1="160" x2="0" y2="150"/>
+<line x1="-160" y1="0" x2="-150" y2="0"/>
+<line x1="160" y1="0" x2="150" y2="0"/>
+</g>
+<g stroke="#7CFF8A" stroke-width="0.6" opacity="0.5">
+<g transform="rotate(45)"><line x1="0" y1="-160" x2="0" y2="-152"/></g>
+<g transform="rotate(135)"><line x1="0" y1="-160" x2="0" y2="-152"/></g>
+<g transform="rotate(225)"><line x1="0" y1="-160" x2="0" y2="-152"/></g>
+<g transform="rotate(315)"><line x1="0" y1="-160" x2="0" y2="-152"/></g>
+</g>
+
+<polygon points="0,-140 121.24,-70 121.24,70 0,140 -121.24,70 -121.24,-70" fill="none" stroke="url(#nlg2)" stroke-width="2.5" stroke-linejoin="round"/>
+
+<polygon points="0,-130 112.58,-65 112.58,65 0,130 -112.58,65 -112.58,-65" fill="url(#innerhex)" stroke="#1A2A30" stroke-width="0.5"/>
+
+<g>
+<circle cx="0" cy="-140" r="7" fill="#0A1418" stroke="#4DFFD6" stroke-width="2"/>
+<circle cx="0" cy="-140" r="3" fill="#4DFFD6"/>
+
+<circle cx="121.24" cy="-70" r="7" fill="#0A1418" stroke="#7CFF8A" stroke-width="2"/>
+<circle cx="121.24" cy="-70" r="3" fill="#7CFF8A"/>
+
+<circle cx="121.24" cy="70" r="7" fill="#0A1418" stroke="#FFD84D" stroke-width="2"/>
+<circle cx="121.24" cy="70" r="3" fill="#FFD84D"/>
+
+<circle cx="0" cy="140" r="7" fill="#0A1418" stroke="#FF5C9E" stroke-width="2"/>
+<circle cx="0" cy="140" r="3" fill="#FF5C9E"/>
+
+<circle cx="-121.24" cy="70" r="7" fill="#0A1418" stroke="#C55CFF" stroke-width="2"/>
+<circle cx="-121.24" cy="70" r="3" fill="#C55CFF"/>
+
+<circle cx="-121.24" cy="-70" r="7" fill="#0A1418" stroke="#5C9EFF" stroke-width="2"/>
+<circle cx="-121.24" cy="-70" r="3" fill="#5C9EFF"/>
+</g>
+
+<g stroke-width="1.2" opacity="0.8" fill="none">
+<path d="M 0,-133 L 0,-80 L 20,-60" stroke="#4DFFD6"/>
+<path d="M 115,-66 L 75,-43 L 55,-30" stroke="#7CFF8A"/>
+<path d="M 115,66 L 75,43 L 55,30" stroke="#FFD84D"/>
+<path d="M 0,133 L 0,80 L -20,60" stroke="#FF5C9E"/>
+<path d="M -115,66 L -75,43 L -55,30" stroke="#C55CFF"/>
+<path d="M -115,-66 L -75,-43 L -55,-30" stroke="#5C9EFF"/>
+</g>
+
+<polygon points="0,-55 47.63,-27.5 47.63,27.5 0,55 -47.63,27.5 -47.63,-27.5" fill="#0A1418" stroke="url(#nlg)" stroke-width="1.5"/>
+
+<g>
+<polygon points="0,-38 33,19 -33,19" fill="none" stroke="#4DFFD6" stroke-width="2" stroke-linejoin="round" opacity="0.9"/>
+<polygon points="0,38 33,-19 -33,-19" fill="none" stroke="#FF5C9E" stroke-width="2" stroke-linejoin="round" opacity="0.9"/>
+</g>
+
+<circle cx="0" cy="0" r="10" fill="url(#core)"/>
+<circle cx="0" cy="0" r="4" fill="#FFFFFF"/>
+<circle cx="0" cy="0" r="2" fill="#4DFFD6"/>
+
+<g stroke="#E8FFF4" stroke-width="1" opacity="0.9">
+<line x1="-16" y1="0" x2="-12" y2="0"/>
+<line x1="12" y1="0" x2="16" y2="0"/>
+<line x1="0" y1="-16" x2="0" y2="-12"/>
+<line x1="0" y1="12" x2="0" y2="16"/>
+</g>
+
+<g>
+<circle cx="60.62" cy="-105" r="3" fill="#4DFFD6"/>
+<circle cx="121.24" cy="0" r="3" fill="#7CFF8A"/>
+<circle cx="60.62" cy="105" r="3" fill="#FFD84D"/>
+<circle cx="-60.62" cy="105" r="3" fill="#FF5C9E"/>
+<circle cx="-121.24" cy="0" r="3" fill="#C55CFF"/>
+<circle cx="-60.62" cy="-105" r="3" fill="#5C9EFF"/>
+</g>
+
+<g stroke-width="1.5" opacity="0.9" fill="none" stroke-linecap="round">
+<line x1="0" y1="-168" x2="0" y2="-150" stroke="#4DFFD6"/>
+<line x1="145.49" y1="-84" x2="129.91" y2="-75" stroke="#7CFF8A"/>
+<line x1="145.49" y1="84" x2="129.91" y2="75" stroke="#FFD84D"/>
+<line x1="0" y1="168" x2="0" y2="150" stroke="#FF5C9E"/>
+<line x1="-145.49" y1="84" x2="-129.91" y2="75" stroke="#C55CFF"/>
+<line x1="-145.49" y1="-84" x2="-129.91" y2="-75" stroke="#5C9EFF"/>
+</g>
+
+</g>
+
+</svg>
